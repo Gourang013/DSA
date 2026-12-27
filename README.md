@@ -19,10 +19,12 @@ Problem Solving
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Gourang013/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Gourang013/DSA/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Gourang013/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Gourang013/DSA/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -47,4 +49,8 @@ Problem Solving
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Gourang013/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Gourang013/DSA/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 <!---LeetCode Topics End-->
