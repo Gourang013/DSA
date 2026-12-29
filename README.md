@@ -6,6 +6,7 @@ Problem Solving
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2652-sum-multiples](https://github.com/Gourang013/DSA/tree/main/2652-sum-multiples/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Gourang013/DSA/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3894-traffic-signal-color](https://github.com/Gourang013/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
