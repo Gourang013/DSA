@@ -21,6 +21,7 @@ Problem Solving
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Gourang013/DSA/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Gourang013/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0442-find-all-duplicates-in-an-array](https://github.com/Gourang013/DSA/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [1109-corporate-flight-bookings](https://github.com/Gourang013/DSA/tree/main/1109-corporate-flight-bookings/) | Medium |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Gourang013/DSA/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Gourang013/DSA/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
@@ -28,6 +29,7 @@ Problem Solving
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Gourang013/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0442-find-all-duplicates-in-an-array](https://github.com/Gourang013/DSA/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Gourang013/DSA/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Gourang013/DSA/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 ## Divide and Conquer
@@ -40,6 +42,7 @@ Problem Solving
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Gourang013/DSA/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Gourang013/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0442-find-all-duplicates-in-an-array](https://github.com/Gourang013/DSA/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
