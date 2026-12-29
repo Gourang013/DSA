@@ -6,6 +6,7 @@ Problem Solving
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Gourang013/DSA/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3894-traffic-signal-color](https://github.com/Gourang013/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -22,11 +23,13 @@ Problem Solving
 | [0347-top-k-frequent-elements](https://github.com/Gourang013/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1109-corporate-flight-bookings](https://github.com/Gourang013/DSA/tree/main/1109-corporate-flight-bookings/) | Medium |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Gourang013/DSA/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Gourang013/DSA/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Gourang013/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Gourang013/DSA/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Gourang013/DSA/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
