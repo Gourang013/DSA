@@ -5,9 +5,6 @@ public:
         int ans = 0;
 
         for (int target : {goal, goal - 1}) {
-            if (target < 0){
-                continue;
-            }
 
             int left = 0, sum = 0, count = 0;
             for (int right = 0; right < n; right++) {
