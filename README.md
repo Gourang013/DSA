@@ -12,6 +12,7 @@ Problem Solving
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0058-length-of-last-word](https://github.com/Gourang013/DSA/tree/main/0058-length-of-last-word/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Gourang013/DSA/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Gourang013/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/Gourang013/DSA/tree/main/3894-traffic-signal-color/) | Easy |
