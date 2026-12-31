@@ -32,6 +32,7 @@ Problem Solving
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Gourang013/DSA/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Gourang013/DSA/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Gourang013/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Gourang013/DSA/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Gourang013/DSA/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -41,6 +42,7 @@ Problem Solving
 | [0930-binary-subarrays-with-sum](https://github.com/Gourang013/DSA/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Gourang013/DSA/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Gourang013/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Gourang013/DSA/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Gourang013/DSA/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -85,4 +87,8 @@ Problem Solving
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/Gourang013/DSA/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Gourang013/DSA/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 <!---LeetCode Topics End-->
