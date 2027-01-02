@@ -28,6 +28,7 @@ Problem Solving
 | [0215-kth-largest-element-in-an-array](https://github.com/Gourang013/DSA/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Gourang013/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Gourang013/DSA/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
+| [0493-reverse-pairs](https://github.com/Gourang013/DSA/tree/main/0493-reverse-pairs/) | Hard |
 | [0930-binary-subarrays-with-sum](https://github.com/Gourang013/DSA/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1109-corporate-flight-bookings](https://github.com/Gourang013/DSA/tree/main/1109-corporate-flight-bookings/) | Medium |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Gourang013/DSA/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
@@ -51,6 +52,7 @@ Problem Solving
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Gourang013/DSA/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Gourang013/DSA/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0493-reverse-pairs](https://github.com/Gourang013/DSA/tree/main/0493-reverse-pairs/) | Hard |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -105,4 +107,28 @@ Problem Solving
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2596-check-knight-tour-configuration](https://github.com/Gourang013/DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/Gourang013/DSA/tree/main/0493-reverse-pairs/) | Hard |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/Gourang013/DSA/tree/main/0493-reverse-pairs/) | Hard |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/Gourang013/DSA/tree/main/0493-reverse-pairs/) | Hard |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/Gourang013/DSA/tree/main/0493-reverse-pairs/) | Hard |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/Gourang013/DSA/tree/main/0493-reverse-pairs/) | Hard |
+## Treap
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/Gourang013/DSA/tree/main/0493-reverse-pairs/) | Hard |
 <!---LeetCode Topics End-->
