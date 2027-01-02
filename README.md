@@ -20,6 +20,7 @@ Problem Solving
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Gourang013/DSA/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2596-check-knight-tour-configuration](https://github.com/Gourang013/DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [3894-traffic-signal-color](https://github.com/Gourang013/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -32,6 +33,7 @@ Problem Solving
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Gourang013/DSA/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Gourang013/DSA/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Gourang013/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2596-check-knight-tour-configuration](https://github.com/Gourang013/DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Gourang013/DSA/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Gourang013/DSA/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 ## Hash Table
@@ -91,4 +93,16 @@ Problem Solving
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Gourang013/DSA/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2596-check-knight-tour-configuration](https://github.com/Gourang013/DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2596-check-knight-tour-configuration](https://github.com/Gourang013/DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2596-check-knight-tour-configuration](https://github.com/Gourang013/DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 <!---LeetCode Topics End-->
